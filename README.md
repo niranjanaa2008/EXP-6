@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | Niranjanaa| **Reg. No.:** |26012848 |
+| **Name:** | Niranjanaa CT| **Reg. No.:** |26012848 |
 |---|---|---|---|
 | **Date:** |04.12.2026 | **Batch / Section:** |26ODJ102 |
 
